@@ -1,0 +1,6 @@
+{"type":"user","uuid":"u-001","timestamp":"2026-07-21T03:00:00.000Z","message":{"role":"user","content":"帮我做点事"}}
+{"type":"assistant","uuid":"a-001","timestamp":"2026-07-21T03:00:10.000Z","message":{"model":"claude-fable-5","usage":{"input_tokens":2,"cache_creation_input_tokens":30985,"cache_read_input_tokens":20423,"output_tokens":854}}}
+{"type":"assistant","uuid":"a-002","timestamp":"2026-07-21T03:01:00.000Z","message":{"model":"claude-fable-5","usage":{"input_tokens":10,"cache_creation_input_tokens":0,"cache_read_input_tokens":50000,"output_tokens":1200}}}
+this line is not valid json {{{
+{"type":"assistant","uuid":"a-003","timestamp":"2026-07-21T03:02:00.000Z","message":{"model":"claude-haiku-4-5","usage":{"input_tokens":500,"output_tokens":20}}}
+{"type":"assistant","uuid":"a-004","timestamp":"2026-07-21T03:03:00.000Z","message":{"model":"claude-fable-5","content":[{"type":"text","text":"没有 usage 字段的行"}]}}

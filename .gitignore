@@ -1,0 +1,64 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# local data
+data/
+.playwright-mcp/
+*.png
+
+# python 字节码（menubar 插件跑起来就会生成）
+__pycache__/
+*.py[cod]
+
+# 本地数据库兜底：这个项目存的就是真实用量，任何位置的库都不能进仓库
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# 本地个人产物（务必保持忽略）
+# 不带前导斜杠：子目录里冒出来的同名目录也要挡住，前导斜杠只管仓库根
+output/
+.superpowers/
+.claude/
